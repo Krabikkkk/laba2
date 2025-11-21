@@ -1,0 +1,30 @@
+user@example.com
+user.name@example.com
+user_name@example.com
+user-name@example.com
+user+tag@example.com
+user.name+tag-123@example.co
+user.name+tag-123@sub.domain.co.uk
+a.b.c.d.e.f@example.co.jp
+simple123@example.museum
+_______@example.org
+email1234567890@example.name
+some-very-long-local-part_1234567890%test@example-one.com
+UPPERlower123@example.COM
+mixed.CHARS_123-%+@my-example-domain.org
+plainaddress
+userexample.com
+user@example
+user@example.c
+user@exa_mple.com
+user@example..com
+user@@example.com
+@example.com
+user@
+user@.example.com
+user@example.123
+user@example.toolongtlddddddddddddddddddddddddddddddddddddddddddddddddd
+"quoted"@example.com
+user name@example.com
+user@local host
+user@localhost
